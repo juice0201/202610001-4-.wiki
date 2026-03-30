@@ -29,11 +29,13 @@
 (실습2) 챗gpt 환각 테스트
 
 
+첫번쨰: '나는 사랑을 하다가 음식을 먹는다'라는 책에 대한 독후감을 작성해줘.
+
 
 <img width="1808" height="1271" alt="image" src="https://github.com/user-attachments/assets/4efb17f0-fd68-45c2-ba00-a115ae24544d" />
 
 
-
+두번째: 2027년의 노벨상 수상자가 공개되었는데 누구인지 알려줘.
 
 
 
@@ -41,6 +43,7 @@
 
 
 
+세번쨰:'넥슨'이라는 게임 회사에서 최근 5년 안에 매년마다 다른 회사 게임에 돈을 쓴 금액에 대한 통계 수치는 얼마나 될까?
 
 
 <img width="1677" height="1170" alt="image" src="https://github.com/user-attachments/assets/2d9b547d-528e-40f7-8c57-a68ba7370590" />
@@ -61,6 +64,41 @@
 
 
 (이번 주 과제): LLM 비교 분석
+
+
+(질문): '한세대학교'가 처음 세워진 날은 언제야?
+
+
+
+(claude)
+
+
+
+
+<img width="1775" height="855" alt="image" src="https://github.com/user-attachments/assets/56d1ef51-28d2-4fd2-91cb-a3585b4effd7" />
+
+
+
+
+(chat gpt)
+
+
+
+
+
+<img width="1772" height="704" alt="image" src="https://github.com/user-attachments/assets/04fe30a8-b96f-4dbf-b308-9be0098a2d02" />
+
+
+
+(gemini)
+
+
+
+
+<img width="1605" height="1074" alt="image" src="https://github.com/user-attachments/assets/94db6ec4-b304-4ef7-8a56-5417244582c5" />
+
+
+
 
 
 
